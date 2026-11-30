@@ -1,0 +1,21 @@
+# Redmi 5 Plus (vince) device config.
+# Shipped as halium.yaml: the overlay store only bind-mounts over files that
+# already exist in the rootfs, and halium.yaml is the empty file provided for
+# that purpose. A new devices/vince.yaml would be skipped.
+vince:
+  Name: vince
+  PrettyName: Xiaomi Redmi 5 Plus
+  DeviceType: phone
+  # 1080x2160 panel, 5.99" (~403 ppi)
+  GridUnit: 22
+  PrimaryOrientation: Portrait
+
+  # ayatana-indicator-power: led:torch_0 needs led:switch enabled to light up
+  FlashlightSysfsPath: "/sys/class/leds/led:torch_0/brightness"
+  FlashlightSwitchPath: "/sys/class/leds/led:switch/brightness"
+
+  # hfd-service: single-colour notification LED
+  SingleColorLedSysfsPath: /sys/class/leds/red
+
+  # repowerd: there is no /sys/class/backlight on this kernel
+  BacklightSysfsPath: /sys/class/leds/lcd-backlight
