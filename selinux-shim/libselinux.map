@@ -1,0 +1,9 @@
+LIBSELINUX_R {
+  global:
+    selinux_status_open;
+    selinux_status_close;
+    selinux_status_updated;
+    selinux_check_access;
+  local:
+    *;
+};
