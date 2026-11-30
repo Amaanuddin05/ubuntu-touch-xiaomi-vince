@@ -1,0 +1,53 @@
+##########
+# Basic device information
+deviceinfo_name="Redmi 5 Plus"
+deviceinfo_manufacturer="Xiaomi"
+deviceinfo_codename="vince"
+
+deviceinfo_arch="aarch64"
+deviceinfo_kernel_arch="aarch64"
+
+deviceinfo_halium_version="12"
+deviceinfo_ubuntu_touch_release="24.04-2.x"
+
+##########
+# Kernel
+deviceinfo_kernel_source="https://github.com/starlight5234/android_kernel_xiaomi_vince.git"
+deviceinfo_kernel_source_branch="main"
+deviceinfo_kernel_defconfig="halium_vince_defconfig"
+
+deviceinfo_kernel_cmdline="androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78af000 androidboot.usbconfigfs=true loop.max_part=16"
+
+deviceinfo_kernel_clang_compile="true"
+deviceinfo_kernel_llvm_compile="false"
+deviceinfo_kernel_use_lld="false"
+deviceinfo_kernel_image_name="Image.gz-dtb"
+deviceinfo_kernel_disable_modules="false"
+
+##########
+# Boot image (header v0, non-A/B)
+deviceinfo_bootimg_header_version="0"
+deviceinfo_flash_pagesize="2048"
+deviceinfo_flash_offset_base="0x80000000"
+deviceinfo_flash_offset_kernel="0x00008000"
+deviceinfo_flash_offset_ramdisk="0x01000000"
+deviceinfo_flash_offset_second="0x00000000"
+deviceinfo_flash_offset_tags="0x00000100"
+
+deviceinfo_bootimg_os_version="12"
+deviceinfo_bootimg_os_patch_level="2022-07-05"
+
+## Ramdisk (non-dynamic partitions)
+deviceinfo_prebuilt_boot_ramdisk_source="https://github.com/halium/initramfs-tools-halium/releases/download/continuous/initrd.img-touch-arm64"
+deviceinfo_ramdisk_compression="gzip"
+
+## Recovery
+deviceinfo_use_unified_recovery="true"
+deviceinfo_unified_recovery_ui_density="xxhdpi"
+deviceinfo_has_recovery_partition="true"
+
+##########
+# System & Rootfs
+deviceinfo_rootfs_image_sector_size="4096"
+deviceinfo_system_partition_size="3584M"
+deviceinfo_use_overlaystore="true"

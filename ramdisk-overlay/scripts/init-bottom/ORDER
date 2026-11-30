@@ -1,0 +1,4 @@
+/scripts/init-bottom/udev "$@"
+[ -e /conf/param.conf ] && . /conf/param.conf
+mkdir -p /run/first_stage_ramdisk
+cp /etc/fstab.vince /run/first_stage_ramdisk/fstab.qcom

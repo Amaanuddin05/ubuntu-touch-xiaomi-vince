@@ -1,0 +1,8 @@
+# mount point	fstype	device					[device2] [fstype2]
+/boot		emmc	/dev/block/bootdevice/by-name/boot
+/recovery	emmc	/dev/block/bootdevice/by-name/recovery
+/system		ext4	/dev/block/bootdevice/by-name/system
+/vendor		ext4	/dev/block/bootdevice/by-name/cust
+/cache		ext4	/dev/block/bootdevice/by-name/cache
+/data		ext4	/dev/block/bootdevice/by-name/userdata
+/misc		emmc	/dev/block/bootdevice/by-name/misc

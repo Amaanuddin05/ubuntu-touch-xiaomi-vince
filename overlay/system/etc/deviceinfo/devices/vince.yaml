@@ -1,0 +1,10 @@
+vince:
+  Name: Redmi 5 Plus
+  PrettyName: Xiaomi Redmi 5 Plus
+  DeviceType: phone
+  GridUnit: 22
+  SupportedOrientations:
+    - Portrait
+    - InvertedPortrait
+    - Landscape
+    - InvertedLandscape

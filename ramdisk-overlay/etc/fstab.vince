@@ -1,0 +1,1 @@
+/dev/block/bootdevice/by-name/cust	/vendor	ext4	ro	wait,recoveryonly
