@@ -19,3 +19,7 @@ vince:
 
   # repowerd: there is no /sys/class/backlight on this kernel
   BacklightSysfsPath: /sys/class/leds/lcd-backlight
+
+  # oFono: Android 12 qcrild exposes IRadio@1.5 over hwbinder (slot1, slot2);
+  # there is no /dev/socket/rild, so the default ril plugin finds no modem.
+  OfonoPlugin: binder
