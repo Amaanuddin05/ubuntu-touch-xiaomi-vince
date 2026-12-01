@@ -12,8 +12,13 @@ deviceinfo_ubuntu_touch_release="24.04-2.x"
 
 ##########
 # Kernel
+# Kernel = starlight5234 4.9.232 + our Halium patches on local branch
+# "halium-12" (AppArmor, binder secctx, firmware paths, tas2557 retry, BT,
+# OctaviOS non-legacy camera_v2 + ISPIF IRQ fix). Newer 4.9.3xx vince kernels
+# (OctaviOS) do not start on this device, see the kernel notes.
+# TODO before release: push that branch to our own fork and point at it.
 deviceinfo_kernel_source="https://github.com/starlight5234/android_kernel_xiaomi_vince.git"
-deviceinfo_kernel_source_branch="main"
+deviceinfo_kernel_source_branch="halium-12"
 deviceinfo_kernel_defconfig="halium_vince_defconfig"
 
 deviceinfo_kernel_cmdline="androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78af000 androidboot.usbconfigfs=true loop.max_part=16"
