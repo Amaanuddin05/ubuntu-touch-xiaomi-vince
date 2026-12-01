@@ -23,7 +23,9 @@ vendor's `ueventd.rc`.
 
 ## Getting the image
 
-The image is not stored in git. It will be published with the port's releases.
+The image contains proprietary Xiaomi and Qualcomm files and is not included in
+this repository. Install it by flashing the Android 12 (LineageOS 19.1 based)
+ROM for vince in recovery once, before installing Ubuntu Touch.
 
 To back it up from a phone that already has it, boot to recovery and run:
 
